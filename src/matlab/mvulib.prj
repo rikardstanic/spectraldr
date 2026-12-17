@@ -1,0 +1,143 @@
+<deployment-project plugin="plugin.ezdeploy" plugin-version="1.0">
+  <configuration build-checksum="3918457392" file="C:\Users\stani\OneDrive\Desktop\spectraldr\src\matlab\mvulib.prj" location="C:\Users\stani\OneDrive\Desktop\spectraldr\src\matlab" name="mvulib" preferred-package-location="C:\Users\stani\OneDrive\Desktop\mvulib\build\matlab_compiled\mvulib\for_redistribution" preferred-package-type="package.type.exe" target="target.ezdeploy.library" target-name="Library Compiler">
+    <param.appname>mvulib</param.appname>
+    <param.icon />
+    <param.icons />
+    <param.version>1.0</param.version>
+    <param.authnamewatermark>Rikard Stanić</param.authnamewatermark>
+    <param.email>stanicrikard7@gmail.com</param.email>
+    <param.company />
+    <param.summary>Maximum Variance Unfolding (MVU)</param.summary>
+    <param.description>MATLAB implementation of MVU using SeDuMi optimization package</param.description>
+    <param.screenshot />
+    <param.guid />
+    <param.installpath.string>\mvulib\</param.installpath.string>
+    <param.installpath.combo>option.installpath.programfiles</param.installpath.combo>
+    <param.logo />
+    <param.install.notes />
+    <param.target.install.notes>You must have Python 3.9, 3.10, and/or 3.11 on your machine to install this package. Go to the directory containing your package and the file setup.py and execute:
+
+        python setup.py install [options]
+
+For details, see GettingStarted.html, distributed with this package, or the official Python documentation at:
+
+        https://docs.python.org/2/install/index.html</param.target.install.notes>
+    <param.intermediate>C:\Users\stani\OneDrive\Desktop\spectraldr\build\matlab\mvulib\for_testing</param.intermediate>
+    <param.files.only>C:\Users\stani\OneDrive\Desktop\spectraldr\build\matlab\mvulib\for_redistribution_files_only</param.files.only>
+    <param.output>C:\Users\stani\OneDrive\Desktop\spectraldr\build\matlab\mvulib\for_redistribution</param.output>
+    <param.logdir>C:\Users\stani\OneDrive\Desktop\spectraldr\build\matlab\mvulib</param.logdir>
+    <param.enable.clean.build>false</param.enable.clean.build>
+    <param.user.defined.mcr.options />
+    <param.target.type>subtarget.python.module</param.target.type>
+    <param.support.packages />
+    <param.namespace />
+    <param.classorg />
+    <param.web.mcr>true</param.web.mcr>
+    <param.package.mcr>false</param.package.mcr>
+    <param.no.mcr>false</param.no.mcr>
+    <param.web.mcr.name>MvulibInstaller_web</param.web.mcr.name>
+    <param.package.mcr.name>MyAppInstaller_mcr</param.package.mcr.name>
+    <param.no.mcr.name>MyAppInstaller_app</param.no.mcr.name>
+    <param.windows.command.prompt>true</param.windows.command.prompt>
+    <param.create.log>false</param.create.log>
+    <param.log.file />
+    <param.user.only.registration>false</param.user.only.registration>
+    <param.assembly.net.version>option.net.version.four</param.assembly.net.version>
+    <param.net.enable.remoting>false</param.net.enable.remoting>
+    <param.assembly.type>false</param.assembly.type>
+    <param.encryption.key.file />
+    <param.net.tsa.enable>false</param.net.tsa.enable>
+    <param.net.tsa.assembly />
+    <param.net.tsa.interface />
+    <param.net.tsa.namespace />
+    <param.net.tsa.superclass>Class1</param.net.tsa.superclass>
+    <param.net.tsa.metadata />
+    <param.net.tsa.metadata.assembly>C:\Users\stani\OneDrive\Desktop\spectraldr\src\matlab</param.net.tsa.metadata.assembly>
+    <param.net.saved.interface />
+    <param.cpp.api>option.cpp.all</param.cpp.api>
+    <unset>
+      <param.icon />
+      <param.icons />
+      <param.version />
+      <param.company />
+      <param.screenshot />
+      <param.guid />
+      <param.installpath.string />
+      <param.installpath.combo />
+      <param.logo />
+      <param.install.notes />
+      <param.enable.clean.build />
+      <param.user.defined.mcr.options />
+      <param.support.packages />
+      <param.namespace />
+      <param.classorg />
+      <param.web.mcr />
+      <param.package.mcr />
+      <param.no.mcr />
+      <param.package.mcr.name />
+      <param.no.mcr.name />
+      <param.windows.command.prompt />
+      <param.create.log />
+      <param.log.file />
+      <param.user.only.registration />
+      <param.assembly.net.version />
+      <param.net.enable.remoting />
+      <param.assembly.type />
+      <param.encryption.key.file />
+      <param.net.tsa.enable />
+      <param.net.tsa.assembly />
+      <param.net.tsa.interface />
+      <param.net.tsa.namespace />
+      <param.net.tsa.superclass />
+      <param.net.tsa.metadata />
+      <param.net.tsa.metadata.assembly />
+      <param.net.saved.interface />
+      <param.cpp.api />
+    </unset>
+    <fileset.exports>
+      <file>${PROJECT_ROOT}\mvu.m</file>
+    </fileset.exports>
+    <fileset.classes>
+      <entity.package name="">
+        <entity.class name="Class1">
+          <file>${PROJECT_ROOT}\mvu.m</file>
+        </entity.class>
+      </entity.package>
+    </fileset.classes>
+    <fileset.resources />
+    <fileset.depfun>
+      <file>${PROJECT_ROOT}\getgraph.m</file>
+      <file>${PROJECT_ROOT}\knn.m</file>
+      <file>${PROJECT_ROOT}\myfprintf.m</file>
+    </fileset.depfun>
+    <fileset.package />
+    <fileset.examples>
+      <file>${PROJECT_ROOT}\mvuSample1.m</file>
+    </fileset.examples>
+    <fileset.documentation />
+    <build-deliverables>
+      <file location="C:\Users\stani\OneDrive\Desktop\spectraldr\build\matlab\mvulib\for_testing" name="setup.py" optional="false">C:\Users\stani\OneDrive\Desktop\spectraldr\build\matlab\mvulib\for_testing\setup.py</file>
+      <file location="C:\Users\stani\OneDrive\Desktop\spectraldr\build\matlab\mvulib\for_testing" name="mvulib" optional="false">C:\Users\stani\OneDrive\Desktop\spectraldr\build\matlab\mvulib\for_testing\mvulib</file>
+    </build-deliverables>
+    <workflow />
+    <matlab>
+      <root>C:\Program Files\MATLAB\R2024a</root>
+      <toolboxes />
+    </matlab>
+    <platform>
+      <unix>false</unix>
+      <mac>false</mac>
+      <windows>true</windows>
+      <win2k>false</win2k>
+      <winxp>false</winxp>
+      <vista>false</vista>
+      <linux>false</linux>
+      <solaris>false</solaris>
+      <osver>10.0</osver>
+      <os32>false</os32>
+      <os64>true</os64>
+      <arch>win64</arch>
+      <matlab>true</matlab>
+    </platform>
+  </configuration>
+</deployment-project>
